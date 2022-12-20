@@ -1,1 +1,1 @@
-¡No te olvides de descargarme en las releases!
+¡No te olvides de descargar el script en las releases!
