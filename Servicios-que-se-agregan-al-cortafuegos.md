@@ -1,0 +1,14 @@
+Al ejecutar el script en la segunda fase se van a agregar muchas direcciones IP de diversos servicios, he aquí de poner la lista de servicios que he puesto hasta el momento.
+
+IPs:
+- Google
+- Microsoft
+- OpenDNS
+- Verisign
+- Cloudflare
+- Level3
+- Telefonica Italia Sparkle
+- Telia Company AB
+- TELEFONICA GLOBAL SOLUTIONS SL
+- Columbus Networks USA, Inc.
+- Amazon (Incompleta)
