@@ -1,4 +1,4 @@
-Al ejecutar el script en la segunda fase se van a agregar muchas direcciones IP de diversos servicios, he aquí de poner la lista de servicios que he puesto hasta el momento.
+Al ejecutar el script en la segunda fase se van a agregar muchas reglas de direcciones IP de diversos servicios, he aquí de poner la lista de servicios que he puesto hasta el momento.
 
 Aclaración: Todas son IPv4
 
