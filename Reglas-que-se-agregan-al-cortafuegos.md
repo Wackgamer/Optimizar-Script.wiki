@@ -3,7 +3,7 @@ Al ejecutar el script en la segunda fase se van a agregar muchas reglas de direc
 Aclaración: Todas son IPv4
 
 IPs:
-- Google
+- Google (Incluyendo Google Fiber)
 - Microsoft
 - OpenDNS
 - Verisign
@@ -13,4 +13,5 @@ IPs:
 - Telia Company AB
 - TELEFONICA GLOBAL SOLUTIONS SL
 - Columbus Networks USA, Inc.
-- Amazon (Incompleta)
+- Amazon
+- Cables Submarinos (Incompleto)
