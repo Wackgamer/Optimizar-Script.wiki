@@ -16,3 +16,5 @@ IPs:
 - Amazon
 - Cables Submarinos (Incompleto)
 - GlobeNet
+- Cogent Communications
+- Akamai Technologies, Inc.
